@@ -1,0 +1,15 @@
+# This is to handle to pseduo element click action
+
+String cssPath = "span.collapsed.ad-sign"; // CSS selector for the parent element
+js.executeScript("document.querySelector(arguments[0], '::after').click();", cssPath);
+
+
+
+#This is used to get the pseudo element
+
+WebElement ele1=driver.findElement(By.xpath("//*[@data-target=\"#Dispensary\"]"));
+
+ String script1="return window.getComputedStyle(arguments[0],'::after').getPropertyValue('content')";
+String carrot=js.executeScript(script1,ele1).toString();
+
+
